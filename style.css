@@ -1,0 +1,512 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+li {
+  list-style-type: none;
+}
+
+body{
+  width: 100%;
+  background-color: #f1f1f1;
+}
+.col-1 {
+  width: 8.33%;
+}
+.col-2 {
+  width: 16.66%;
+}
+.col-3 {
+  width: 25%;
+}
+.col-4 {
+  width: 33.33%;
+}
+.col-5 {
+  width: 41.66%;
+}
+.col-6 {
+  width: 50%;
+}
+.col-7 {
+  width: 58.33%;
+}
+.col-8 {
+  width: 66.66%;
+}
+.col-9 {
+  width: 75%;
+}
+.col-10 {
+  width: 83.33%;
+}
+.col-11 {
+  width: 91.66%;
+}
+.col-12 {
+  width: 100%;
+}
+
+.header .logo {
+  width: 100%;
+  height: 50px;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.logo h2 {
+  padding-right: 20px;
+}
+
+.admin{
+  display: flex;
+  margin-top: 50px;
+}
+
+.sidebar{
+    width:20%;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    background-color: white;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    padding:30px 20px;
+    gap:25px;
+}
+
+.profile img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.welcome{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.welcome h3{
+    font-size:18px;
+    font-weight:400;
+}
+
+.welcome span{
+    font-weight:700;
+}
+
+.icons{
+    display:flex;
+    gap:50px;
+}
+
+.icons i{
+    font-size:18px;
+}
+
+.dashboard{
+    padding:40px 20px 20px;
+    font-size:22px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+}
+
+.menu li{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px 20px;
+}
+
+.menu li i{
+    font-size:18px;
+    width:20px;
+}
+
+.menu li a{
+    text-decoration:none;
+    color:#000;
+    font-size:18px;
+
+}
+
+.menu .active{
+    background:#2196f3;
+}
+
+.menu .active a,
+.menu .active i{
+    color:#fff;
+}
+
+.main-dashboard{
+  margin-left:20%;
+  width: 80%;
+  overflow: hidden;
+}
+
+.dash h2{
+  padding: 10px;
+      font-family: "Raleway", sans-serif;
+}
+
+.list ul li{
+  padding: 10px 20px;
+
+}
+
+.active{
+  background-color: #2196f3;
+}
+
+.box{
+  display: flex;
+  gap: 20px;
+  padding: 20px 20px
+  ; 
+}
+
+.box-1 , .box-2 , .box-3 , .box-4{
+    width: 100%;
+    height: 150px;
+} 
+
+.box-1{
+  background-color: red;
+}
+
+.box-2{
+ background-color: #2196f3;
+}
+
+.box-3{
+  background-color: #009688;
+}
+
+.box-4{
+  background-color: orange;
+}
+
+.icon-1{
+  display: flex;
+  gap: 40%;
+}
+
+.icon-1 i{
+  padding: 20px 20px;
+  font-size: 60px;
+  color: #fff;
+}
+
+.icon-1 h2{
+   padding: 20px 20px;
+  font-size: 30px;
+  color: #fff;
+}
+
+.box p{
+  padding: 20px 20px;
+  color: #fff;
+  font-size: 20px;
+}
+
+.map img{
+  width: 100%;
+  padding: 0px 20px;
+}
+.map-section{
+  display: flex;
+  width: 100%;
+}
+
+.info-section{
+    width: 100%;
+    padding: 0px 20px;
+}
+
+.info-section  div{
+    display: flex;
+    align-items: center;
+}
+
+.info-icon{
+    width: 80px;
+    text-align: center;
+}
+
+.info-icon i{
+    font-size: 22px;
+}
+
+.info-letter{
+   width: 600px;
+}
+
+.info-letter p,
+.time p{
+    margin: 0;
+    padding: 10px 20px;
+}
+
+.time{
+    width: 120px;
+    text-align: center;
+}
+
+.none{
+    background-color: #cbcaca;
+}
+
+.gen{
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 30px;
+  padding: 20px 20px;
+}
+
+.title{
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  padding: 0px 0px;
+}
+
+.visitor {
+  display: flex;
+  width: 100%;
+  padding: 20px 20px;
+}
+
+.vis-1 , .vis-2{
+  height: 40px;
+}
+
+.vis-1{
+  width: 25%;
+  background-color: rgb(21, 172, 26);
+}
+
+
+.vis-2{
+  width: 75%;
+  background-color: rgb(200, 198, 193);
+}
+
+.new-user{
+  display: flex;
+  width: 100%;
+  padding: 20px 20px;
+
+}
+
+.user-1 , .user-2{
+  height: 40px;
+  align-content: center;
+  
+}
+
+.user-1{
+  width: 50%;
+  background-color: rgb(198, 152, 36);
+}
+
+
+.user-2{
+  width: 50%;
+  background-color: rgb(200, 198, 193);
+}
+
+.bounce-Rate{
+  display: flex;
+  width: 100%;
+  padding: 20px 20px;
+}
+
+.bounce-1 , .bounce-2{
+  height: 40px;
+}
+
+.bounce-1{
+  width: 75%;
+  background-color: rgb(198, 36, 36);
+}
+
+
+.bounce-2{
+  width: 25%;
+  background-color: rgb(200, 198, 193);
+}
+
+.bounce-1  , .user-1 , .vis-1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.title{
+  padding: 0px 20px;
+}
+
+.Countries{
+  display: flex;
+  padding: 0px 20px;
+  border: 1px solid lightgrey;
+  align-items: center;
+  width: 96%;
+  margin: 0px auto;
+    
+}
+
+.contry-info{
+  padding: 20px 0px;
+}
+
+.contry{
+  width: 75%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.bold{
+  background-color: #cbcaca;
+}
+
+.more{
+  margin: 0px 25px;
+  width: 150px;
+  height: 40px;
+  background-color:#757575;
+  border: none;
+  transform: 1s;
+}
+
+.more:hover{
+  background-color: #989797;
+}
+
+.contry p{
+   font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.recent{
+  padding: 20px;
+   color: black; 
+   font-family:"Segoe UI", Arial, sans-serif;
+}
+
+.recent-box{
+  margin: 0px auto;
+  width: 96%;
+  box-shadow: 1px 2px 5px 2px rgb(66, 66, 66);
+}
+
+.mike , .jill , .jane{
+  display:flex ;
+  padding: 10px 0px;
+  gap: 20px;
+  align-items: center;
+  background-color: #fff;
+}
+
+.user-img{
+  width: 60px;
+  border-radius: 60px;
+  padding: 10px;
+}
+
+.recent-comment-box{
+  padding-left: 20px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+   
+}
+
+.mike p, .jill p, .jane p{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.mike h2, .jill h2, .jane h2{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 10px;
+}
+
+.jhon-comment , .bo-comment{
+  display: flex;
+}
+
+.cmt{
+  padding: 0px 20px;
+}
+
+.info-box{
+  width: 100%;
+  height: 300px;
+  background-color: #616161;display: flex;
+}
+
+.demographic , .system , .target{
+  padding: 50px 40px;
+  display:flex;
+  flex-direction: column;
+  align-items:flex-start;
+  width: 33%;
+  color: #f1f1f1;
+  justify-content: flex-start;
+}
+
+.demographic h5 , .system h5, .target h5{
+  padding:  10px 0px;
+  font-size: 18px;
+  font-family: "Raleway", sans-serif;
+}
+
+.demographic p, .system p, .target p{
+      font-family: "Raleway", sans-serif;
+      font-size: 15px;
+      padding: 15px 0px;
+}
+
+footer h2{
+      font-family: "Raleway", sans-serif;
+      padding: 20px 20px;
+}
+
+.footer , p{
+   font-family: "Raleway", sans-serif;
+   padding: 10px 20px;
+}
+
+font{
+  padding: 0px 20px;
+  font-size: 15px;
+}
+
+font b{
+  font-size: 25px;
+  text-transform: uppercase;
+}
+
+
+
